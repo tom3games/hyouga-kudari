@@ -32,6 +32,8 @@ button{background:none;border:0;cursor:pointer}
 .start small{font:400 12px var(--num);letter-spacing:.08em;color:#3b5870}
 .start.small{font-size:18px;align-self:flex-start;padding:10px 22px}
 .start:active{transform:translateY(2px)}
+.t-row{display:flex;align-items:center;gap:12px}.t-row .start{flex:1;min-width:0}
+.qBtn{flex:none;width:56px;height:56px;border-radius:50%;background:rgba(7,20,32,.55);border:2px solid var(--ice);color:var(--ice);font:400 26px var(--min)}
 .t-foot{display:flex;gap:20px;justify-content:center}
 .link{font:600 13px var(--goth);color:var(--ice);opacity:.85;text-decoration:none;padding:8px 6px;text-shadow:0 1px 8px rgba(7,20,32,.8)}
 
@@ -95,3 +97,6 @@ body.nopads #pads{display:none}
 .tm-adlift .r-dist b{font-size:56px}
 .tm-adlift .card .start{margin-top:0}
 .tm-adlift #bShare{margin-top:0}
+
+/* 背の低い画面（X のアプリの中など）: スタート画面の広告の場所を空ける */
+@media (max-height:720px){.start{padding:10px 18px;font-size:22px}.qBtn{width:48px;height:48px;font-size:22px}.t-bottom{gap:6px}.link{padding:4px 6px}.logo{font-size:clamp(38px,11vw,48px);white-space:nowrap;margin-top:1vh}.t-kicker{left:calc(20px + clamp(38px,11vw,48px)*1.12 + 18px);top:calc(max(18px,env(safe-area-inset-top)) + 1vh + 6px);font-size:12px;line-height:1.7}}

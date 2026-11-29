@@ -17,6 +17,7 @@ const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ==
 function applyLang() {
   document.documentElement.lang = lang
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T(el.dataset.t) })
+  $('howBtn').setAttribute('aria-label', T('how'))
   $('langBtn').textContent = lang === 'ja' ? 'English' : '日本語'
   $('muteBtn').textContent = Snd.muted ? T('sound_off') : T('sound_on')
   const b = store.get('hk_best', null); $('bestTxt').textContent = b ? `${T('best')} ${Math.round(b.dist)}m` : ''
