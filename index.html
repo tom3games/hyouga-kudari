@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#0b1a2b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <script>(function(){var t0=Date.now();function add(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Oswald:wght@400;600&display=swap';document.head.appendChild(l)}(function w(){if(window.__hkReady||Date.now()-t0>8000)add();else setTimeout(w,150)})()})()</script>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div id="view"></div>
@@ -77,8 +77,10 @@
     <p class="r-dist"><b id="rDist">0</b><i>m</i></p>
     <dl><dt data-t="r_time">タイム</dt><dd id="rTime"></dd><dt data-t="r_falls">落下</dt><dd id="rFalls"></dd><dt data-t="r_best">自己ベスト</dt><dd id="rBest"></dd></dl>
     <div class="steps" id="rSteps"></div>
-    <button id="bAgain" class="start" data-t="again">もういちど</button>
-    <a id="bShare" class="link" target="_blank" rel="noopener" data-t="share">Xでポスト</a>
+    <div class="rbtns">
+      <button id="bAgain" class="start" data-t="again">もういちど</button>
+      <a id="bShare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.3 4.7H5.5z" fill="#fff"/></svg><span class="sr" data-t="share">Xでポスト</span></a>
+    </div>
   </div>
 </section>
 
