@@ -100,3 +100,4 @@ body.nopads #pads{display:none}
 
 /* 背の低い画面（X のアプリの中など）: スタート画面の広告の場所を空ける */
 @media (max-height:720px){.start{padding:10px 18px;font-size:22px}.qBtn{width:48px;height:48px;font-size:22px}.t-bottom{gap:6px}.link{padding:4px 6px}.logo{font-size:clamp(38px,11vw,48px);white-space:nowrap;margin-top:1vh}.t-kicker{left:calc(20px + clamp(38px,11vw,48px)*1.12 + 18px);top:calc(max(18px,env(safe-area-inset-top)) + 1vh + 6px);font-size:12px;line-height:1.7}}
+@media (max-height:600px){#title{padding-bottom:calc(8px + var(--bot))}#title .start{padding:6px 16px;font-size:20px}#title .qBtn{width:44px;height:44px;font-size:20px}#title .t-bottom{gap:2px}#title .link{padding:2px 6px}#title .logo{font-size:clamp(28px,8vw,32px);margin-top:0}#title .t-kicker{left:calc(20px + clamp(28px,8vw,32px)*1.12 + 14px);top:calc(max(18px,env(safe-area-inset-top)) + 4px);font-size:11px;line-height:1.6}}
