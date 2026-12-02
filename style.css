@@ -1,3 +1,5 @@
+:root:lang(ko){--min:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--goth:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+:lang(ko) body{word-break:keep-all}
 :root{--ink:#071420;--navy:#0b1a2b;--ice:#eaf6ff;--ice2:#a9d4ee;--mist:#7fa8c4;--coral:#ff6a4d;--bot:calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px));--min:"Hina Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--num:"Oswald","Arial Narrow",system-ui,sans-serif;--goth:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}

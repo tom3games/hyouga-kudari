@@ -17,8 +17,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1a2b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<script>(function(){var t0=Date.now();function add(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Oswald:wght@400;600&display=swap';document.head.appendChild(l)}(function w(){if(window.__hkReady||Date.now()-t0>8000)add();else setTimeout(w,150)})()})()</script>
-<link rel="stylesheet" href="style.css?v=8">
+<script>(function(){var t0=Date.now();function add(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Oswald:wght@400;600&family=Gothic+A1:wght@400;700;900&display=swap';document.head.appendChild(l)}(function w(){if(window.__hkReady||Date.now()-t0>8000)add();else setTimeout(w,150)})()})()</script>
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div id="view"></div>
@@ -99,8 +99,8 @@
   var l=document.getElementById('loading'),tm=0,orig=null;if(!l)return;
   l.addEventListener('pointerdown',function(){
     var t=l.querySelector('.ld-txt');if(!t)return;
-    var en;try{var sv=localStorage.getItem('hk_lang');en=sv?JSON.parse(sv)==='en':!/^ja/.test(navigator.language)}catch(e){en=!/^ja/.test(navigator.language)}
-    if(orig===null)orig=t.textContent;t.textContent=en?'Loading…':'読み込み中…';t.classList.add('tap');
+    var en,ko=/^ko/.test(navigator.language);try{var qq=(location.search.match(/[?&]lang=(ja|en|ko)/)||[])[1];var sv=localStorage.getItem('hk_lang');if(qq){en=qq==='en';ko=qq==='ko'}else if(sv){en=sv==='en'||sv==='"en"';ko=sv==='ko'}else en=!/^(ja|ko)/.test(navigator.language)}catch(e){en=!/^(ja|ko)/.test(navigator.language)}
+    if(orig===null)orig=t.textContent;t.textContent=ko?'불러오는 중…':en?'Loading…':'読み込み中…';t.classList.add('tap');
     clearTimeout(tm);tm=setTimeout(function(){t.textContent=orig;orig=null;t.classList.remove('tap')},1100);
   },{passive:true});
 })();
@@ -117,9 +117,9 @@
   },5000);
 })();
 </script>
-<script src="data.js?v=3"></script>
+<script src="data.js?v=4"></script>
 <script src="js/sfx.js?v=1"></script>
-<script type="module" src="dist/main.js?v=9"></script>
-<script src="support.js?v=5" data-ja="温かいお茶" data-en="a hot tea"></script>
+<script type="module" src="dist/main.js?v=10"></script>
+<script src="support.js?v=6" data-ja="温かいお茶" data-en="a hot tea" data-ko="따뜻한 차 한 잔"></script>
 </body>
 </html>
