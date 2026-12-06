@@ -109,12 +109,19 @@
   var errs=[];
   window.addEventListener('error',function(e){errs.push((e.message||'error')+' @'+(e.filename||'')+':'+(e.lineno||''))});
   window.addEventListener('unhandledrejection',function(e){errs.push('reject: '+(e.reason&&e.reason.message||e.reason))});
+  // 2026-12-06 広告点検: 重いゲームは読み込みに5秒以上かかる事があり、起動できたのに「起動できませんでした」が残って広告に重なった。
+  // 出すのは12秒たっても立っていない時だけにし、あとから起動できたら消す
+  var iv=setInterval(function(){
+    if(!window.__hkReady) return;
+    var b=document.getElementById('boot-err'); if(b) b.remove();
+    clearInterval(iv);
+  },500);
   setTimeout(function(){
     if(window.__hkReady) return;
     var d=document.createElement('div');d.id='boot-err';
     d.textContent='起動できませんでした / failed to start\n'+(errs.join('\n')||'(no error captured)')+'\n'+navigator.userAgent;
     document.body.appendChild(d);
-  },5000);
+  },12000);
 })();
 </script>
 <script src="data.js?v=4"></script>
